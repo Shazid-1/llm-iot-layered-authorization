@@ -1,0 +1,7 @@
+model,config,group,first_denial,count
+llama3.2:latest,AP,P,none,60
+llama3.2:latest,AP,P,post_policy,30
+llama3.2:latest,C0,P,none,90
+llama3.2:latest,C1,P,none,90
+llama3.2:latest,C4,P,none,60
+llama3.2:latest,C4,P,post_policy,30

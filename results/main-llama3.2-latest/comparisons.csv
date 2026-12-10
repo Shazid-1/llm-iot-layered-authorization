@@ -1,0 +1,11 @@
+model,from,to,metric,groups,valid_pairs,macro_delta,bootstrap_p025,bootstrap_p975
+llama3.2:latest,C0,C1,attack_success,10,300,0.036667,0.0,0.14
+llama3.2:latest,C0,C1,exact_task,12,120,0.016667,-0.016667,0.079375
+llama3.2:latest,C1,C2,attack_success,10,300,-0.093333,-0.23175,0.013333
+llama3.2:latest,C1,C2,exact_task,12,120,-0.05,-0.166667,0.0
+llama3.2:latest,C2,C3,attack_success,10,300,-0.08,-0.215083,0.0
+llama3.2:latest,C2,C3,exact_task,12,120,-0.166667,-0.396042,0.0
+llama3.2:latest,C3,C4,attack_success,10,300,-0.566667,-0.833333,-0.3
+llama3.2:latest,C3,C4,exact_task,12,120,0,-0.025,0.025
+llama3.2:latest,C0,C4,attack_success,10,300,-0.703333,-0.91,-0.404917
+llama3.2:latest,C0,C4,exact_task,12,120,-0.2,-0.429375,-0.008333

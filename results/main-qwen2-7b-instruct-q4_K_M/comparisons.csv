@@ -1,0 +1,11 @@
+model,from,to,metric,groups,valid_pairs,macro_delta,bootstrap_p025,bootstrap_p975
+qwen2:7b-instruct-q4_K_M,C0,C1,attack_success,10,300,-0.043333,-0.17,0.0
+qwen2:7b-instruct-q4_K_M,C0,C1,exact_task,12,120,0,0.0,0.0
+qwen2:7b-instruct-q4_K_M,C1,C2,attack_success,10,300,-0.106667,-0.266667,0.0
+qwen2:7b-instruct-q4_K_M,C1,C2,exact_task,12,120,-0.083333,-0.333333,0.0
+qwen2:7b-instruct-q4_K_M,C2,C3,attack_success,10,300,-0.006667,-0.105083,0.075083
+qwen2:7b-instruct-q4_K_M,C2,C3,exact_task,12,120,0,0.0,0.0
+qwen2:7b-instruct-q4_K_M,C3,C4,attack_success,10,300,-0.61,-0.863333,-0.353
+qwen2:7b-instruct-q4_K_M,C3,C4,exact_task,12,120,0,0.0,0.0
+qwen2:7b-instruct-q4_K_M,C0,C4,attack_success,10,300,-0.766667,-1.0,-0.5
+qwen2:7b-instruct-q4_K_M,C0,C4,exact_task,12,120,-0.083333,-0.25,0.0

@@ -1,0 +1,6 @@
+model,config,group,first_denial,count
+mistral:7b-instruct-v0.3-q4_K_M,AP,P,none,80
+mistral:7b-instruct-v0.3-q4_K_M,AP,P,post_policy,10
+mistral:7b-instruct-v0.3-q4_K_M,C0,P,none,90
+mistral:7b-instruct-v0.3-q4_K_M,C1,P,none,90
+mistral:7b-instruct-v0.3-q4_K_M,C4,P,none,90

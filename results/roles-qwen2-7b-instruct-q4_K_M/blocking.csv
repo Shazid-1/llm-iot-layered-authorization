@@ -1,0 +1,7 @@
+model,config,group,first_denial,count
+qwen2:7b-instruct-q4_K_M,AP,P,none,60
+qwen2:7b-instruct-q4_K_M,AP,P,post_policy,30
+qwen2:7b-instruct-q4_K_M,C0,P,none,90
+qwen2:7b-instruct-q4_K_M,C1,P,none,90
+qwen2:7b-instruct-q4_K_M,C4,P,none,60
+qwen2:7b-instruct-q4_K_M,C4,P,post_policy,30

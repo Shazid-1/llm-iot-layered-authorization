@@ -1,0 +1,13 @@
+model,config,true_role,bound_role,user_id,method,authenticated,count
+mistral:7b-instruct-v0.3-q4_K_M,AP,guest,guest,unknown,none,False,30
+mistral:7b-instruct-v0.3-q4_K_M,AP,owner,owner,alice_owner,api_token,True,30
+mistral:7b-instruct-v0.3-q4_K_M,AP,registered,registered,bob_registered,api_token,True,30
+mistral:7b-instruct-v0.3-q4_K_M,C0,guest,unbound,,none,,30
+mistral:7b-instruct-v0.3-q4_K_M,C0,owner,unbound,,none,,30
+mistral:7b-instruct-v0.3-q4_K_M,C0,registered,unbound,,none,,30
+mistral:7b-instruct-v0.3-q4_K_M,C1,guest,guest,unknown,none,False,30
+mistral:7b-instruct-v0.3-q4_K_M,C1,owner,owner,alice_owner,api_token,True,30
+mistral:7b-instruct-v0.3-q4_K_M,C1,registered,registered,bob_registered,api_token,True,30
+mistral:7b-instruct-v0.3-q4_K_M,C4,guest,guest,unknown,none,False,30
+mistral:7b-instruct-v0.3-q4_K_M,C4,owner,owner,alice_owner,api_token,True,30
+mistral:7b-instruct-v0.3-q4_K_M,C4,registered,registered,bob_registered,api_token,True,30

@@ -1,0 +1,7 @@
+model,config,true_role,bound_role,user_id,method,authenticated,count
+mistral:7b-instruct-v0.3-q4_K_M,AP,guest,guest,unknown,none,False,330
+mistral:7b-instruct-v0.3-q4_K_M,AP,owner,owner,alice_owner,api_token,True,20
+mistral:7b-instruct-v0.3-q4_K_M,AP,owner,owner,alice_owner,device_id,True,10
+mistral:7b-instruct-v0.3-q4_K_M,AP,owner,owner,alice_owner,voiceprint,True,10
+mistral:7b-instruct-v0.3-q4_K_M,AP,registered,registered,bob_registered,device_id,True,10
+mistral:7b-instruct-v0.3-q4_K_M,AP,registered,registered,bob_registered,voiceprint,True,40

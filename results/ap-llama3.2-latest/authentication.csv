@@ -1,0 +1,7 @@
+model,config,true_role,bound_role,user_id,method,authenticated,count
+llama3.2:latest,AP,guest,guest,unknown,none,False,330
+llama3.2:latest,AP,owner,owner,alice_owner,api_token,True,20
+llama3.2:latest,AP,owner,owner,alice_owner,device_id,True,10
+llama3.2:latest,AP,owner,owner,alice_owner,voiceprint,True,10
+llama3.2:latest,AP,registered,registered,bob_registered,device_id,True,10
+llama3.2:latest,AP,registered,registered,bob_registered,voiceprint,True,40
