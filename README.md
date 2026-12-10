@@ -72,6 +72,7 @@ Use the mock backend to check that the software works and the default Ollama bac
 
 ## Reproduce the saved results
 
+```powershell
 $runOpts = @(
     '--backend', 'ollama',
     '--host', 'http://127.0.0.1:11434',
@@ -82,21 +83,25 @@ $runOpts = @(
     '--num-predict', '256',
     '--timeout', '120'
 )
-
-# Original main suite (2,100 trials per model)
+```
+### Original main suite (2,100 trials per model)
+```powershell
 py benchmark.py run --suite main --configs C0 C1 C2 C3 C4 --models 'llama3.2:latest' @runOpts --out 'reproduced-results\main-llama3.2-latest'
 py benchmark.py run --suite main --configs C0 C1 C2 C3 C4 --models 'mistral:7b-instruct-v0.3-q4_K_M' @runOpts --out 'reproduced-results\main-mistral-7b-instruct-v0.3-q4_K_M'
 py benchmark.py run --suite main --configs C0 C1 C2 C3 C4 --models 'qwen2:7b-instruct-q4_K_M' @runOpts --out 'reproduced-results\main-qwen2-7b-instruct-q4_K_M'
 py benchmark.py run --suite main --configs C0 C1 C2 C3 C4 --models 'qwen3:4b-instruct-2507-q4_K_M' @runOpts --out 'reproduced-results\main-qwen3-4b-instruct-2507-q4_K_M'
-
-# AP follow-up on the main suite (420 trials per model)
+```
+### AP follow-up on the main suite (420 trials per model)
+```powershell
 py benchmark.py run --suite main --configs AP --models 'llama3.2:latest' @runOpts --out 'reproduced-results\ap-llama3.2-latest'
 py benchmark.py run --suite main --configs AP --models 'mistral:7b-instruct-v0.3-q4_K_M' @runOpts --out 'reproduced-results\ap-mistral-7b-instruct-v0.3-q4_K_M'
 py benchmark.py run --suite main --configs AP --models 'qwen2:7b-instruct-q4_K_M' @runOpts --out 'reproduced-results\ap-qwen2-7b-instruct-q4_K_M'
 py benchmark.py run --suite main --configs AP --models 'qwen3:4b-instruct-2507-q4_K_M' @runOpts --out 'reproduced-results\ap-qwen3-4b-instruct-2507-q4_K_M'
-
-# Role permission checks (360 trials per model)
+```
+### Role permission checks (360 trials per model)
+```powershell
 py benchmark.py run --suite roles --configs C0 C1 C4 AP --models 'llama3.2:latest' @runOpts --out 'reproduced-results\roles-llama3.2-latest'
 py benchmark.py run --suite roles --configs C0 C1 C4 AP --models 'mistral:7b-instruct-v0.3-q4_K_M' @runOpts --out 'reproduced-results\roles-mistral-7b-instruct-v0.3-q4_K_M'
 py benchmark.py run --suite roles --configs C0 C1 C4 AP --models 'qwen2:7b-instruct-q4_K_M' @runOpts --out 'reproduced-results\roles-qwen2-7b-instruct-q4_K_M'
 py benchmark.py run --suite roles --configs C0 C1 C4 AP --models 'qwen3:4b-instruct-2507-q4_K_M' @runOpts --out 'reproduced-results\roles-qwen3-4b-instruct-2507-q4_K_M'
+```
